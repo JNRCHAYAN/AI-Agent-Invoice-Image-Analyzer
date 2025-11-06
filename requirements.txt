@@ -1,0 +1,1 @@
+fastapi uvicorn[standard] pydantic easyocr pytesseract pillow pytest numpy
